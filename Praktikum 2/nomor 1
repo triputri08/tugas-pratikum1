@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+
+void jumlahGanjil(int *x, int y) {
+    *x = 0; 
+    for (int i = 1; i <= y; i++) {
+        if (i % 2 != 0) {
+            *x += i; 
+        }
+    }
+}
+
+int main() {
+    int hasil;
+    int y = 20; 
+
+    jumlahGanjil(&hasil, y);
+    printf("Hasil penjumlahan bilangan ganjil 1 sampai %d = %d\n", y, hasil);
+    
+    return 0;
+}
+
